@@ -1,0 +1,2 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+GROQ_API_KEY=gsk_your_key_here
