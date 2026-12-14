@@ -14,7 +14,7 @@
 - **Next.js 16** (App Router) + **Tailwind CSS 4**
 - **Cloudflare Workers** hosting via **OpenNext**
 - **Cloudflare D1** database (SQLite)
-- **Groq**: `whisper-large-v3-turbo` for speech to text, `llama-3.3-70b-versatile` as the judge
+- **Groq**: `whisper-large-v3-turbo` for speech to text, `openai/gpt-oss-120b` as the judge
 - Audio is never stored. Only transcripts and scores are saved.
 
 ## How a round works

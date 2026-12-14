@@ -14,7 +14,7 @@
       "binding": "DB",
       "database_name": "quip-db",
       // Paste the id printed by `npx wrangler d1 create quip-db`
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "b5f5a850-8b0c-4976-b280-8f61a1637f33",
       "migrations_dir": "migrations"
     }
   ],

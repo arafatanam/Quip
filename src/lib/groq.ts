@@ -3,7 +3,7 @@ import type { Word } from "./metrics";
 
 const BASE = "https://api.groq.com/openai/v1";
 export const STT_MODEL = "whisper-large-v3-turbo";
-export const LLM_MODEL = "llama-3.3-70b-versatile";
+export const LLM_MODEL = "openai/gpt-oss-120b";
 
 // A filler-heavy prompt nudges Whisper to keep disfluencies instead of cleaning them up.
 const FILLER_PROMPT = "Umm, so, uh, like, I mean, you know, hmm... I was, uh, basically thinking, like, um, yeah.";
